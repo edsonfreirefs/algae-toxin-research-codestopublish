@@ -1,0 +1,36 @@
+# Pylint settings of the publication code (run: pylint 00_utils 0*_*/*.py).
+# The legacy/ folder is not checked.
+
+[MAIN]
+ignore=legacy
+# the scripts import the shared modules of 00_utils through sys.path
+init-hook="import os, sys; sys.path.insert(0, os.path.join(os.getcwd(), '00_utils'))"
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+# numbered scripts (01_eda.py) and the module names fixed by the pickled models
+module-rgx=^([0-9]{2}_[a-z0-9_]+|[a-z_][a-z0-9_]*|ModelPipelines|CrossValMethod)$
+# conventional short names in data analysis and plotting
+good-names=i,j,k,n,r,c,g,d,f,p,t,x,y,a,b,X,ax,df,ds,cv,dx,dy,ha,va,xr,yb,ya,y0,y1,x0,x1
+good-names-rgxs=^X_[a-z]+$,^(lat|lon)[0-9]$
+
+[SIMILARITIES]
+# ignore short repeated tails (save figure, main guard)
+min-similarity-lines=8
+
+[DESIGN]
+# figure scripts draw many elements in one function
+max-locals=25
+max-statements=70
+max-args=9
+max-positional-arguments=7
+max-attributes=10
+
+[MESSAGES CONTROL]
+disable=
+    # shared modules are imported after adding 00_utils to sys.path (see init-hook)
+    wrong-import-position,
+    # matplotlib.use("Agg") must run before pyplot is imported
+    ungrouped-imports,

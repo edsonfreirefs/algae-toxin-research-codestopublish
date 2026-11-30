@@ -1,0 +1,205 @@
+toxin,strategy,lead,validation,feature,importance
+DSP,norkyst,0,time,FS,0.003285
+DSP,norkyst,0,time,N$^{2}$,0.003889
+DSP,norkyst,0,time,Phot.,0.003242
+DSP,norkyst,0,time,SSS,0.002551
+DSP,norkyst,0,time,SST,0.000291
+DSP,norkyst,0,spatial,SSS,0.003878
+DSP,norkyst,0,spatial,N$^{2}$,0.003638
+DSP,norkyst,0,spatial,SST,0.001514
+DSP,norkyst,0,spatial,Phot.,0.000752
+DSP,norkyst,0,spatial,FS,-0.000261
+DSP,norkyst,1,time,FS,0.003232
+DSP,norkyst,1,time,N$^{2}$,0.005249
+DSP,norkyst,1,time,Phot.,0.005567
+DSP,norkyst,1,time,SSS,0.003169
+DSP,norkyst,1,time,SST,9.6e-05
+DSP,norkyst,1,spatial,SSS,0.002432
+DSP,norkyst,1,spatial,FS,0.000503
+DSP,norkyst,1,spatial,N$^{2}$,0.000371
+DSP,norkyst,1,spatial,SST,-0.000123
+DSP,norkyst,1,spatial,Phot.,-0.000407
+DSP,norkyst,2,time,FS,0.003318
+DSP,norkyst,2,time,N$^{2}$,0.003873
+DSP,norkyst,2,time,Phot.,0.004721
+DSP,norkyst,2,time,SSS,0.002864
+DSP,norkyst,2,time,SST,4.5e-05
+DSP,norkyst,2,spatial,SSS,0.00162
+DSP,norkyst,2,spatial,N$^{2}$,0.000901
+DSP,norkyst,2,spatial,FS,0.000385
+DSP,norkyst,2,spatial,SST,0.000266
+DSP,norkyst,2,spatial,Phot.,-0.000105
+DSP,nfsa,0,time,A. tam.,-5e-05
+DSP,nfsa,0,time,Alex. spp.,-5.8e-05
+DSP,nfsa,0,time,D. acum.,0.001144
+DSP,nfsa,0,time,D. acuta,0.000703
+DSP,nfsa,0,time,D. norv.,0.001736
+DSP,nfsa,0,time,DST (Last meas.),0.139673
+DSP,nfsa,0,time,FS,0.000228
+DSP,nfsa,0,time,N$^{2}$,0.000366
+DSP,nfsa,0,time,PST (Last meas.),-4e-06
+DSP,nfsa,0,time,Phot.,0.000285
+DSP,nfsa,0,time,SSS,0.000857
+DSP,nfsa,0,time,SST,0.00093
+DSP,nfsa,0,spatial,DST (Last meas.),0.088724
+DSP,nfsa,0,spatial,D. acum.,0.002214
+DSP,nfsa,0,spatial,D. acuta,0.000947
+DSP,nfsa,0,spatial,D. norv.,0.000757
+DSP,nfsa,0,spatial,SSS,0.000275
+DSP,nfsa,0,spatial,SST,2.4e-05
+DSP,nfsa,0,spatial,PST (Last meas.),1e-05
+DSP,nfsa,0,spatial,A. tam.,1e-06
+DSP,nfsa,0,spatial,Alex. spp.,-4e-05
+DSP,nfsa,0,spatial,FS,-0.000177
+DSP,nfsa,0,spatial,Phot.,-0.000348
+DSP,nfsa,0,spatial,N$^{2}$,-0.000452
+DSP,nfsa,1,time,A. tam.,-0.00016
+DSP,nfsa,1,time,Alex. spp.,-0.000366
+DSP,nfsa,1,time,D. acum.,0.001595
+DSP,nfsa,1,time,D. acuta,0.000399
+DSP,nfsa,1,time,D. norv.,0.001571
+DSP,nfsa,1,time,DST (Last meas.),0.136616
+DSP,nfsa,1,time,FS,-0.000294
+DSP,nfsa,1,time,N$^{2}$,0.000624
+DSP,nfsa,1,time,PST (Last meas.),-3.1e-05
+DSP,nfsa,1,time,Phot.,0.00092
+DSP,nfsa,1,time,SSS,0.000982
+DSP,nfsa,1,time,SST,0.000757
+DSP,nfsa,1,spatial,DST (Last meas.),0.08729
+DSP,nfsa,1,spatial,D. acum.,0.002806
+DSP,nfsa,1,spatial,D. acuta,0.0005
+DSP,nfsa,1,spatial,SSS,0.000411
+DSP,nfsa,1,spatial,D. norv.,0.000398
+DSP,nfsa,1,spatial,A. tam.,-0.0
+DSP,nfsa,1,spatial,Alex. spp.,-7e-06
+DSP,nfsa,1,spatial,PST (Last meas.),-0.000285
+DSP,nfsa,1,spatial,N$^{2}$,-0.0003
+DSP,nfsa,1,spatial,FS,-0.000333
+DSP,nfsa,1,spatial,SST,-0.000352
+DSP,nfsa,1,spatial,Phot.,-0.000573
+DSP,nfsa,2,time,A. tam.,-9.8e-05
+DSP,nfsa,2,time,Alex. spp.,-8.5e-05
+DSP,nfsa,2,time,D. acum.,0.002015
+DSP,nfsa,2,time,D. acuta,0.000538
+DSP,nfsa,2,time,D. norv.,0.001546
+DSP,nfsa,2,time,DST (Last meas.),0.133473
+DSP,nfsa,2,time,FS,0.000583
+DSP,nfsa,2,time,N$^{2}$,0.000538
+DSP,nfsa,2,time,PST (Last meas.),6.4e-05
+DSP,nfsa,2,time,Phot.,0.000507
+DSP,nfsa,2,time,SSS,0.001253
+DSP,nfsa,2,time,SST,0.000389
+DSP,nfsa,2,spatial,DST (Last meas.),0.083366
+DSP,nfsa,2,spatial,D. acum.,0.001749
+DSP,nfsa,2,spatial,D. norv.,0.000422
+DSP,nfsa,2,spatial,D. acuta,0.000345
+DSP,nfsa,2,spatial,SSS,0.000293
+DSP,nfsa,2,spatial,Alex. spp.,-5e-06
+DSP,nfsa,2,spatial,A. tam.,-1e-05
+DSP,nfsa,2,spatial,PST (Last meas.),-2.5e-05
+DSP,nfsa,2,spatial,Phot.,-0.000144
+DSP,nfsa,2,spatial,FS,-0.00019
+DSP,nfsa,2,spatial,N$^{2}$,-0.00027
+DSP,nfsa,2,spatial,SST,-0.00064
+PSP,norkyst,0,time,FS,-0.000116
+PSP,norkyst,0,time,N$^{2}$,0.000764
+PSP,norkyst,0,time,Phot.,0.001084
+PSP,norkyst,0,time,SSS,0.000194
+PSP,norkyst,0,time,SST,0.003329
+PSP,norkyst,0,spatial,Phot.,0.004072
+PSP,norkyst,0,spatial,SSS,0.002969
+PSP,norkyst,0,spatial,SST,0.00214
+PSP,norkyst,0,spatial,FS,0.000209
+PSP,norkyst,0,spatial,N$^{2}$,-0.000512
+PSP,norkyst,1,time,FS,0.000644
+PSP,norkyst,1,time,N$^{2}$,0.001146
+PSP,norkyst,1,time,Phot.,0.000698
+PSP,norkyst,1,time,SSS,0.001162
+PSP,norkyst,1,time,SST,0.004114
+PSP,norkyst,1,spatial,SSS,0.004938
+PSP,norkyst,1,spatial,Phot.,0.002174
+PSP,norkyst,1,spatial,SST,0.001054
+PSP,norkyst,1,spatial,FS,-0.000186
+PSP,norkyst,1,spatial,N$^{2}$,-0.000322
+PSP,norkyst,2,time,FS,0.000871
+PSP,norkyst,2,time,N$^{2}$,0.000888
+PSP,norkyst,2,time,Phot.,-0.0
+PSP,norkyst,2,time,SSS,0.002005
+PSP,norkyst,2,time,SST,0.004314
+PSP,norkyst,2,spatial,SSS,0.002169
+PSP,norkyst,2,spatial,SST,0.000166
+PSP,norkyst,2,spatial,FS,-0.00096
+PSP,norkyst,2,spatial,N$^{2}$,-0.00124
+PSP,norkyst,2,spatial,Phot.,-0.002242
+PSP,nfsa,0,time,A. tam.,-6e-06
+PSP,nfsa,0,time,Alex. spp.,0.000311
+PSP,nfsa,0,time,D. acum.,0.000319
+PSP,nfsa,0,time,D. acuta,-3e-06
+PSP,nfsa,0,time,D. norv.,5.3e-05
+PSP,nfsa,0,time,DST (Last meas.),-0.000558
+PSP,nfsa,0,time,FS,-0.000547
+PSP,nfsa,0,time,N$^{2}$,0.000591
+PSP,nfsa,0,time,PST (Last meas.),0.043008
+PSP,nfsa,0,time,Phot.,0.0007
+PSP,nfsa,0,time,SSS,0.000603
+PSP,nfsa,0,time,SST,0.003379
+PSP,nfsa,0,spatial,PST (Last meas.),0.035485
+PSP,nfsa,0,spatial,SSS,0.00074
+PSP,nfsa,0,spatial,Phot.,0.000395
+PSP,nfsa,0,spatial,Alex. spp.,0.000266
+PSP,nfsa,0,spatial,A. tam.,1.5e-05
+PSP,nfsa,0,spatial,D. norv.,1.3e-05
+PSP,nfsa,0,spatial,FS,-5e-06
+PSP,nfsa,0,spatial,N$^{2}$,-0.000102
+PSP,nfsa,0,spatial,D. acuta,-0.000144
+PSP,nfsa,0,spatial,DST (Last meas.),-0.000177
+PSP,nfsa,0,spatial,SST,-0.000178
+PSP,nfsa,0,spatial,D. acum.,-0.00024
+PSP,nfsa,1,time,A. tam.,1.3e-05
+PSP,nfsa,1,time,Alex. spp.,0.00047
+PSP,nfsa,1,time,D. acum.,0.000303
+PSP,nfsa,1,time,D. acuta,-2.8e-05
+PSP,nfsa,1,time,D. norv.,0.000111
+PSP,nfsa,1,time,DST (Last meas.),-3.8e-05
+PSP,nfsa,1,time,FS,-0.000114
+PSP,nfsa,1,time,N$^{2}$,0.000744
+PSP,nfsa,1,time,PST (Last meas.),0.040068
+PSP,nfsa,1,time,Phot.,0.000735
+PSP,nfsa,1,time,SSS,0.001102
+PSP,nfsa,1,time,SST,0.001944
+PSP,nfsa,1,spatial,PST (Last meas.),0.043396
+PSP,nfsa,1,spatial,SSS,0.001205
+PSP,nfsa,1,spatial,SST,0.001099
+PSP,nfsa,1,spatial,D. acum.,0.000508
+PSP,nfsa,1,spatial,D. norv.,0.00033
+PSP,nfsa,1,spatial,Alex. spp.,0.000312
+PSP,nfsa,1,spatial,A. tam.,0.000233
+PSP,nfsa,1,spatial,N$^{2}$,0.000149
+PSP,nfsa,1,spatial,D. acuta,4.8e-05
+PSP,nfsa,1,spatial,DST (Last meas.),2e-06
+PSP,nfsa,1,spatial,Phot.,-0.000249
+PSP,nfsa,1,spatial,FS,-0.000555
+PSP,nfsa,2,time,A. tam.,-0.000119
+PSP,nfsa,2,time,Alex. spp.,0.000389
+PSP,nfsa,2,time,D. acum.,-3e-05
+PSP,nfsa,2,time,D. acuta,-5e-06
+PSP,nfsa,2,time,D. norv.,0.00028
+PSP,nfsa,2,time,DST (Last meas.),0.00013
+PSP,nfsa,2,time,FS,0.000232
+PSP,nfsa,2,time,N$^{2}$,-0.000218
+PSP,nfsa,2,time,PST (Last meas.),0.043858
+PSP,nfsa,2,time,Phot.,-0.000682
+PSP,nfsa,2,time,SSS,0.001134
+PSP,nfsa,2,time,SST,0.002469
+PSP,nfsa,2,spatial,PST (Last meas.),0.043045
+PSP,nfsa,2,spatial,SSS,0.001987
+PSP,nfsa,2,spatial,Phot.,0.00183
+PSP,nfsa,2,spatial,SST,0.001114
+PSP,nfsa,2,spatial,N$^{2}$,0.000531
+PSP,nfsa,2,spatial,FS,0.00026
+PSP,nfsa,2,spatial,DST (Last meas.),0.000253
+PSP,nfsa,2,spatial,Alex. spp.,0.000107
+PSP,nfsa,2,spatial,D. acum.,7e-05
+PSP,nfsa,2,spatial,A. tam.,4.3e-05
+PSP,nfsa,2,spatial,D. acuta,1.7e-05
+PSP,nfsa,2,spatial,D. norv.,-7.4e-05

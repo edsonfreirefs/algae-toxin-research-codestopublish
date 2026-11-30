@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor scratch files
+.vscode/.filedump
+
+# Large spatial outputs are stored outside the repository
+# (see project_path / project_name in ExperimentConfig.json)
+*.nc
+*.tif
+*.mp4
+*.log
+
+# Only one trained model is kept per toxin / strategy / lead
+model_rank*.pkl
+
+# Spatial block validation: hyperopt trial state (resumable runs, re-creatable)
+legacy/00_models/spatial/**/trials.pkl
+legacy/00_models/spatial/**/trials.pkl.tmp
+# fold models of the spatial test (~85 MB; re-created from cv_hyperopt.csv by 02_train_models.py)
+legacy/00_models/spatial/**/model.pkl
+
+# NFSA monitoring data and tables derived from it are not distributed (see README, Data)
+00_data/toxins_spatialqcapplied.csv
+00_data/algae.csv
+00_data/toxinlag.csv
+00_data/train_test.csv
+legacy/00_models/spatial/**/predictions.csv
+legacy/00_models/spatial/**/oob_predictions.csv
+legacy/00_models/spatial/**/baselines.csv
