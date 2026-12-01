@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Algae toxin probabilistic forecast: code for the manuscript"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Silva
+    given-names: Edson
+    affiliation: "Nansen Environmental and Remote Sensing Center"
+    orcid: "https://orcid.org/0000-0002-1097-9801"
+repository-code: "https://github.com/edsonfreirefs/algae-toxin-research-codestopublish"
+keywords:
+  - harmful algal blooms
+  - shellfish toxins
+  - probabilistic forecast
+  - XGBoost
+  - Norkyst
